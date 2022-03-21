@@ -1,4 +1,12 @@
-  // this is section 3, the UI section.
+The code for the pages are roughly split into 3 sections.
+1. The associated .css file ("./DiscoverInfo.css" for this particular one)
+2. Data fetching with useState and useEffect
+3. The actual UI
+If there is anything you already understand, feel free to skim through it.
+If there is anything that i do not go through thoroughly enough, feel free to ask questions.  
+
+
+// this is section 3, the UI section.
     // the general philosophy here is to do as much with HTML and CSS as possible.
     // there is arguably more memorization in HTML and CSS,
     // but HTML and CSS are pretty much incapable of crashing things.
